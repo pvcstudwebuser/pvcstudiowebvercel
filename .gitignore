@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if you add tooling later)
+node_modules/
+npm-debug.log*
+
+# Build artefacts
+dist/
+*.zip

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PVC Studio</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- ——— CREDITS POPUP ——— -->
+<div id="creditsOverlay" style="display:none;">
+  <div id="creditsBox">
+    <button id="creditsClose" onclick="closeCredits()">✕</button>
+    <div id="creditsHeader">Congrats, you found Credits!! :D</div>
+    <div id="creditsScroll">
+      <div id="creditsInner">
+        <!-- Block 1 (original) -->
+        <div class="credits-block">
+          <p class="credit-role">Founders</p>
+          <p class="credit-name">Baconisgod5678 <span class="credit-title">— Founder / CEO of PVC Studio</span></p>
+          <p class="credit-name">Whitt_RBLX <span class="credit-title">— Co-founder of PVC Studio</span></p>
+          <p class="credit-role">PVCCrews</p>
+          <p class="credit-name">Youssef <span class="credit-title">(yuo1996) — Animator / Roblox Filmmaker / Film Associates</span></p>
+          <p class="credit-name">Meh <span class="credit-title">— Storyboarder</span></p>
+          <p class="credit-name">Minji <span class="credit-title">— Storyboarder</span></p>
+          <p class="credit-name">Hopian <span class="credit-title">— Composer</span></p>
+          <p class="credit-name">z3ro (Ethan) <span class="credit-title">— Director</span></p>
+          <p class="credit-name">FoxAndroid (RSVP) <span class="credit-title">— Animator / Voice Actor</span></p>
+          <p class="credit-name">Exauluc <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Blade <span class="credit-title">— Story Writer</span></p>
+          <p class="credit-name">Kepler (p1co_21) <span class="credit-title">— Writer / Screenplay</span></p>
+          <p class="credit-name">ShrekConfirmed (RSVP) <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Amitgial <span class="credit-title">— Film Associates / Composer</span></p>
+          <p class="credit-name">Joe <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">kernightz <span class="credit-title">— Voice Actor</span></p>
+          <p class="credit-name">SerpentBlox (dyb_ugo) <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Fedorda <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Daler (Dalers_Nol) <span class="credit-title">— Director</span></p>
+          <p class="credit-name">Palo <span class="credit-title">— Composer / Discord Moderator</span></p>
+          <p class="credit-name">Robenn <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">npcthenpc._ <span class="credit-title">— Voice Actor</span></p>
+          
+        <p class="credit-role">Supporters / Studios who helped throughout this Journey :')</p>
+        <div class="supporter-logos">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-1" src="assets/images/logo-zoarial-movies.png"   alt="Zoarial Movies" title="Zoarial Movies">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-2" src="assets/images/logo-rsvp.png"      alt="RSVP"           title="RSVP">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-3" src="assets/images/logo-ryfilm.png"    alt="RYFILM"         title="RYFILM">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-4" src="assets/images/logo-cineblox.png"  alt="CineBlox"       title="CineBlox">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-5" src="assets/images/logo-horizon.png"   alt="Horizon"        title="Horizon">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-6" src="assets/images/logo-top-hat-studios.png"    alt="Top Hat Studios" title="Top Hat Studios">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-7" src="assets/images/logo-esa-associations.png"       alt="ESA Associations" title="ESA Associations">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-8" src="assets/images/logo-exauluc-group.png" alt="ExauLuc Group" title="ExauLuc Group" style="height:80px;">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-9" src="assets/images/logo-phizer-studios.png" alt="Phizer Studios" title="Phizer Studios" style="height:56px;">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-10" src="assets/images/logo-studio-1.png"      alt="Studio"         title="Studio">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-11" src="assets/images/logo-studio-2.png"      alt="Studio"         title="Studio">
+          <img class="supporter-logo" loading="lazy" decoding="async" id="img-asset-12" src="assets/images/logo-studio-3.png" alt="Studio"         title="Studio">
+        </div>
+          
+        <p class="credit-role">Sources that built into this One website</p>
+        <p class="credit-source-line">✨ Liquid Glass Refraction: <span class="credit-source-ref">Kube.io</span> &amp; <span class="credit-source-ref">Snell-Descartes Law</span></p>
+                <p class="credit-source-line">🚀 Deployed and Domain by</p>
+        <div class="source-logos">
+          <img class="source-logo" loading="lazy" decoding="async" id="img-asset-13" src="assets/images/logo-vercel.png" alt="Vercel" title="Vercel">
+          <img class="source-logo" loading="lazy" decoding="async" id="img-asset-14" src="assets/images/logo-stackryze.png" alt="Stackryze" title="Stackryze">
+          <img class="source-logo" loading="lazy" decoding="async" id="img-asset-15" src="assets/images/logo-source-studio.png" alt="Studio" title="Studio" style="height:28px;filter:brightness(3) drop-shadow(0 1px 4px rgba(0,0,0,0.4));">
+        </div>
+        <p class="credit-source-line">🎵 Music by <span class="credit-source-ref">Hopian</span></p>
+        <p class="credit-source-line">🛡️ Protected by</p>
+        <div class="source-logos">
+          <img class="source-logo" loading="lazy" decoding="async" id="img-asset-16" src="assets/images/logo-cloudflare.png" alt="Cloudflare" title="Cloudflare">
+        </div>
+          <p class="credit-thanks">Thank you for Supporting our Studio since 2023. &lt;3</p>
+        <div style="text-align:center; margin: 28px 0 20px;">
+          <img id="img-asset-17" src="assets/images/logo-topipehz.png" alt="topipeHZ" style="height:120px; width:auto; object-fit:contain; filter:drop-shadow(0 2px 12px rgba(0,0,0,0.45));">
+        </div>
+        <p class="credit-copy">© PVC Studio (PVC) 2023– &nbsp;·&nbsp; All Rights Reserved by topipeHZ<br><span class="credit-copy-sub">(a Creativity House &amp; Roblox Filmmaking Group for PVC Studio, Tophat Studios, CGFilms and Horizon Studios / formerly Daring Baking Industries)</span></p>
+        <p class="credit-statement">This Studio supports Autism Foundation and LGBTQ Peoples, and Also stands with Palestine. ❤️‍🩹</p>
+        </div>
+        <!-- Block 2 (duplicate for seamless loop) -->
+        <div class="credits-block">
+          <p class="credit-role">Founders</p>
+          <p class="credit-name">Baconisgod5678 <span class="credit-title">— Founder / CEO of PVC Studio</span></p>
+          <p class="credit-name">Whitt_RBLX <span class="credit-title">— Co-founder of PVC Studio</span></p>
+          <p class="credit-role">PVCCrews</p>
+          <p class="credit-name">Youssef <span class="credit-title">(yuo1996) — Animator / Roblox Filmmaker / Film Associates</span></p>
+          <p class="credit-name">Meh <span class="credit-title">— Storyboarder</span></p>
+          <p class="credit-name">Minji <span class="credit-title">— Storyboarder</span></p>
+          <p class="credit-name">Hopian <span class="credit-title">— Composer</span></p>
+          <p class="credit-name">z3ro (Ethan) <span class="credit-title">— Director</span></p>
+          <p class="credit-name">FoxAndroid (RSVP) <span class="credit-title">— Animator / Voice Actor</span></p>
+          <p class="credit-name">Exauluc <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Blade <span class="credit-title">— Story Writer</span></p>
+          <p class="credit-name">Kepler (p1co_21) <span class="credit-title">— Writer / Screenplay</span></p>
+          <p class="credit-name">ShrekConfirmed (RSVP) <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Amitgial <span class="credit-title">— Film Associates / Composer</span></p>
+          <p class="credit-name">Joe <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">kernightz <span class="credit-title">— Voice Actor</span></p>
+          <p class="credit-name">SerpentBlox (dyb_ugo) <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Fedorda <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">Daler (Dalers_Nol) <span class="credit-title">— Director</span></p>
+          <p class="credit-name">Palo <span class="credit-title">— Composer / Discord Moderator</span></p>
+          <p class="credit-name">Robenn <span class="credit-title">— Film Associates</span></p>
+          <p class="credit-name">npcthenpc._ <span class="credit-title">— Voice Actor</span></p>
+          
+        <p class="credit-role">Supporters / Studios who helped throughout this Journey :')</p>
+        <div class="supporter-logos">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-1" src=""   alt="Zoarial Movies" title="Zoarial Movies">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-2" src=""      alt="RSVP"           title="RSVP">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-3" src=""    alt="RYFILM"         title="RYFILM">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-4" src=""  alt="CineBlox"       title="CineBlox">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-5" src=""   alt="Horizon"        title="Horizon">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-6" src=""    alt="Top Hat Studios" title="Top Hat Studios">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-7" src=""       alt="ESA Associations" title="ESA Associations">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-8" src="" alt="ExauLuc Group" title="ExauLuc Group" style="height:80px;">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-9" src="" alt="Phizer Studios" title="Phizer Studios" style="height:56px;">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-10" src=""      alt="Studio"         title="Studio">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-11" src=""      alt="Studio"         title="Studio">
+          <img class="supporter-logo" loading="lazy" decoding="async" data-srcref="img-asset-12" src="" alt="Studio"         title="Studio">
+        </div>
+          
+        <p class="credit-role">Sources that built into this One website</p>
+        <p class="credit-source-line">✨ Liquid Glass Refraction: <span class="credit-source-ref">Kube.io</span> &amp; <span class="credit-source-ref">Snell-Descartes Law</span></p>
+                <p class="credit-source-line">🚀 Deployed and Domain by</p>
+        <div class="source-logos">
+          <img class="source-logo" loading="lazy" decoding="async" data-srcref="img-asset-13" src="" alt="Vercel" title="Vercel">
+          <img class="source-logo" loading="lazy" decoding="async" data-srcref="img-asset-14" src="" alt="Stackryze" title="Stackryze">
+          <img class="source-logo" loading="lazy" decoding="async" data-srcref="img-asset-15" src="" alt="Studio" title="Studio" style="height:28px;filter:brightness(3) drop-shadow(0 1px 4px rgba(0,0,0,0.4));">
+        </div>
+        <p class="credit-source-line">🎵 Music by <span class="credit-source-ref">Hopian</span></p>
+        <p class="credit-source-line">🛡️ Protected by</p>
+        <div class="source-logos">
+          <img class="source-logo" loading="lazy" decoding="async" data-srcref="img-asset-16" src="" alt="Cloudflare" title="Cloudflare">
+        </div>
+          <p class="credit-thanks">Thank you for Supporting our Studio since 2023. &lt;3</p>
+        <div style="text-align:center; margin: 28px 0 20px;">
+          <img data-srcref="img-asset-17" src="" alt="topipeHZ" style="height:120px; width:auto; object-fit:contain; filter:drop-shadow(0 2px 12px rgba(0,0,0,0.45));">
+        </div>
+        <p class="credit-copy">© PVC Studio (PVC) 2023– &nbsp;·&nbsp; All Rights Reserved by topipeHZ<br><span class="credit-copy-sub">(a Creativity House &amp; Roblox Filmmaking Group for PVC Studio, Tophat Studios, CGFilms and Horizon Studios / formerly Daring Baking Industries)</span></p>
+        <p class="credit-statement">This Studio supports Autism Foundation and LGBTQ Peoples, and Also stands with Palestine. ❤️‍🩹</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ——— FRACTAL GLASS BACKGROUND ——— -->
+<canvas id="liquid-canvas" aria-hidden="true"></canvas>
+<div class="fractal-glass-wrap">
+  <div class="draggable blue-rectangle" id="rectangle1"></div>
+  <div class="draggable yellow-circle"  id="rectangle2"></div>
+  <div class="glass-overlay">
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+    <div class="glass"></div>
+  </div>
+</div>
+
+<!-- ——— AD BLOCKER PILL ——— -->
+<div id="adblocker-pill" role="status" aria-live="polite">
+  <span class="pill-dot"></span>
+  <span>i know you're using a AD Blocker lil bro🤑</span>
+  <span class="pill-close" onclick="this.parentElement.remove()" title="Dismiss">✕</span>
+</div>
+
+<!-- ——— ADBLOCKER PILL: Animated Kube.io Liquid Glass Filter ——— -->
+<svg id="lg-animated-svg" width="0" height="0" style="position:fixed;top:0;left:0;pointer-events:none;z-index:-1;overflow:visible;">
+  <defs>
+
+    <!-- NAV PILL animated refraction -->
+    <filter id="lg-nav-animated" filterUnits="userSpaceOnUse"
+            color-interpolation-filters="sRGB"
+            x="-5%" y="-15%" width="110%" height="130%">
+      <feTurbulence id="nav-turb" type="fractalNoise"
+        baseFrequency="0.010 0.015" numOctaves="3" seed="2" result="noise"/>
+      <feColorMatrix type="saturate" values="10" in="noise" result="sharpNoise"/>
+      <feDisplacementMap in="SourceGraphic" in2="sharpNoise"
+        scale="22" xChannelSelector="R" yChannelSelector="G" result="refracted"/>
+      <feFlood flood-color="rgba(255,255,255,0.20)" result="rimColor"/>
+      <feComposite in="rimColor" in2="SourceGraphic" operator="in" result="rim"/>
+      <feGaussianBlur id="nav-rim-blur" in="rim" stdDeviation="1.2" result="rimBlur"/>
+      <feBlend in="refracted" in2="rimBlur" mode="screen"/>
+    </filter>
+
+    <!-- HAMBURGER animated refraction -->
+    <filter id="lg-burger-animated" filterUnits="userSpaceOnUse"
+            color-interpolation-filters="sRGB"
+            x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence id="burger-turb" type="fractalNoise"
+        baseFrequency="0.016 0.022" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="10" in="noise" result="sharpNoise"/>
+      <feDisplacementMap in="SourceGraphic" in2="sharpNoise"
+        scale="16" xChannelSelector="R" yChannelSelector="G" result="refracted"/>
+      <feFlood flood-color="rgba(255,255,255,0.25)" result="rimColor"/>
+      <feComposite in="rimColor" in2="SourceGraphic" operator="in" result="rim"/>
+      <feGaussianBlur id="burger-rim-blur" in="rim" stdDeviation="1.5" result="rimBlur"/>
+      <feBlend in="refracted" in2="rimBlur" mode="screen"/>
+    </filter>
+
+    <!-- DROPDOWN animated refraction -->
+    <filter id="lg-dropdown-animated" filterUnits="userSpaceOnUse"
+            color-interpolation-filters="sRGB"
+            x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence id="dropdown-turb" type="fractalNoise"
+        baseFrequency="0.009 0.013" numOctaves="3" seed="9" result="noise"/>
+      <feColorMatrix type="saturate" values="8" in="noise" result="sharpNoise"/>
+      <feDisplacementMap in="SourceGraphic" in2="sharpNoise"
+        scale="26" xChannelSelector="R" yChannelSelector="G" result="refracted"/>
+      <feFlood flood-color="rgba(255,255,255,0.18)" result="rimColor"/>
+      <feComposite in="rimColor" in2="SourceGraphic" operator="in" result="rim"/>
+      <feGaussianBlur id="dropdown-rim-blur" in="rim" stdDeviation="1.0" result="rimBlur"/>
+      <feBlend in="refracted" in2="rimBlur" mode="screen"/>
+    </filter>
+
+    <!-- ADBLOCKER PILL animated refraction -->
+    <filter id="lg-adpill-animated" filterUnits="userSpaceOnUse"
+            color-interpolation-filters="sRGB"
+            x="-15%" y="-30%" width="130%" height="160%">
+      <feTurbulence id="adpill-turb" type="fractalNoise"
+        baseFrequency="0.013 0.020" numOctaves="3" seed="4" result="noise"/>
+      <feColorMatrix type="saturate" values="9" in="noise" result="sharpNoise"/>
+      <feDisplacementMap in="SourceGraphic" in2="sharpNoise"
+        scale="28" xChannelSelector="R" yChannelSelector="G" result="refracted"/>
+      <feFlood flood-color="rgba(255,255,255,0.22)" result="rimColor"/>
+      <feComposite in="rimColor" in2="SourceGraphic" operator="in" result="rim"/>
+      <feGaussianBlur id="adpill-rim-blur" in="rim" stdDeviation="1.5" result="rimBlur"/>
+      <feBlend in="refracted" in2="rimBlur" mode="screen"/>
+    </filter>
+
+  </defs>
+</svg>
+
+<!-- ——— KEEP ANDROID OPEN BANNER ——— -->
+<div id="kao-banner-wrap"></div>
+<script src="https://keepandroidopen.org/banner.js?size=minimal&animation=off&id=kao-banner-wrap"></script>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo" id="navLogo" onclick="handleLogoClick(event)" role="button" style="cursor:pointer;"><img id="img-asset-18" src="assets/images/nav-logo.png" style="height:32px; width:auto; display:block;" alt="Studio Logo" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);"></span>
+  <ul class="nav-links">
+    <li><a href="#films">Films</a></li>
+    <li><a href="#about">Studio</a></li>
+  </ul>
+  <a href="#" class="nav-cta" style="display:none;">Pitch Us</a>
+  <div class="nav-hamburger" id="navHamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- DROPDOWN MENU -->
+  <div class="nav-dropdown" id="navDropdown">
+    <a href="#" class="nav-dropdown-item" id="collabBtn" onclick="handleCollabClick(event)">
+      <span class="nav-dropdown-icon">🤝</span>
+      <div>
+        <div class="nav-dropdown-title">Collaboration / Associations</div>
+        <div class="nav-dropdown-sub" id="collabSub">Partner with PVC Studio</div>
+      </div>
+    </a>
+    <div class="nav-dropdown-divider"></div>
+    <a href="#" class="nav-dropdown-item" onclick="toggleMenu()">
+      <span class="nav-dropdown-icon">❓</span>
+      <div>
+        <div class="nav-dropdown-title">Help</div>
+        <div class="nav-dropdown-sub">Support & Resources</div>
+      </div>
+    </a>
+  </div>
+</nav>
+
+<!-- COLLAB TOAST -->
+<div id="collabToast" style="
+  display: none;
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: linear-gradient(to bottom, rgba(255,255,255,0.38) 0%, rgba(255,255,255,0.12) 40%, rgba(255,255,255,0.10) 100%);
+  border: 1px solid rgba(255,255,255,0.28);
+
+  backdrop-filter: blur(28px) saturate(1.8) brightness(1.12);
+  -webkit-backdrop-filter: blur(28px) saturate(1.8) brightness(1.12);
+  color: #1A3020;
+  font-family: 'SF Pro Display', 'Avenir Next', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 50px;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  white-space: nowrap;
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 -1px 0 rgba(255, 255, 255, 0.2) inset,
+    inset 0 0 32px rgba(255, 255, 255, 0.08);
+">Soon.. 🤑🔥✌️</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">website still in works, in beta or alpha (lol)</div>
+  <h1 class="hero-title" id="hero-title-text"><em id="hero-greeting">Hi</em><em id="hero-pvc"> PVC</em></h1>
+  <p class="hero-sub">this is PVC Studio, the Makers behind <strong>Redhill</strong> and <strong>(ERROR CODE: 666)</strong></p>
+  <div class="hero-actions">
+    <a href="https://www.imdb.com/search/title/?companies=co1099529" target="_blank" rel="noopener noreferrer" class="btn-primary">View few PVC Films (via IMDb)</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- FILMS -->
+<section class="films-section" id="films">
+  <div class="films-header reveal">
+    <div>
+      <div class="section-label">Feature Films</div>
+      <h2 class="section-title" style="color: #D6E8F5; text-shadow: 0 2px 12px rgba(180, 220, 255, 0.4), 0 4px 32px rgba(100, 170, 230, 0.25), 0 1px 2px rgba(0,0,0,0.5);">Popular Films or idk</h2>
+    </div>
+    <div class="zoarial-cta">
+      <div class="zoarial-cta-info">
+        <img id="img-asset-19" src="assets/images/zoarial-movies-logo.png" alt="Zoarial Movies" class="zoarial-logo">
+        <p class="zoarial-text">For more Information, Head over to our Zoarial Movies Wiki/Database Page!</p>
+      </div>
+      <a href="https://zoarialmovies.org/wiki/PVC_Studio" target="_blank" rel="noopener noreferrer" class="btn-primary btn-enter" id="btn-enter">Enter</a>
+    </div>
+  </div>
+  <div class="films-grid reveal">
+    <div class="film-card" id="film-redhill" ondblclick="window.open('https://redhillpvc.qzz.io','_blank')" style="cursor:pointer;">
+      <div class="film-bg" style="background-image:url('assets/images/film-poster-1.webp');background-size:cover;background-position:center center;filter:brightness(0.78) saturate(0.9);"></div>
+      <div class="film-card-glass"></div>
+      <div class="production-badge">On Production! :)</div>
+      <div class="film-info">
+        <div class="film-genre">Drama</div>
+        <div class="film-title">Redhill</div>
+        <div class="film-year">???? / Directed by Andrei Ferrer (Baconisgod5678) and Daler Franz (Dalers_Nol)</div>
+      </div>
+    </div>
+    <div class="film-card">
+      <div class="film-bg" style="background-image:url('assets/images/film-poster-2.jpg');background-size:cover;background-position:center;filter:brightness(0.6) saturate(0.85);"></div>
+      <div class="film-card-glass"></div>
+      <div class="film-info">
+        <div class="film-genre">Horror</div>
+        <div class="film-title">(ERROR CODE: 666)</div>
+        <div class="film-year">2025 / Directed by Baconisgod5678, iiiiiluyy and SerpentBlox</div>
+      </div>
+    </div>
+    <div class="film-card" id="film-turnaround" ondblclick="window.open('https://turnaroundliminalpvc.dpdns.org','_blank')" style="cursor:pointer;">
+      <div class="film-bg" style="background-image:url('assets/images/film-poster-3.jpg');background-size:cover;background-position:center center;"></div>
+      <div class="film-card-glass"></div>
+      <div class="production-badge">On Production! :)</div>
+      <div class="film-info">
+        <div class="film-genre">Drama</div>
+        <div class="film-title">Turn Around: Liminal</div>
+        <div class="film-year">???? / Directed by Baconisgod5678, iiiiiluyy and SerpentBlox</div>
+      </div>
+    </div>
+
+  </div>
+  <p class="films-tip">💡 Tip: Double-click on <strong>Redhill</strong> and <strong>Turn Around: Liminal</strong> Film Cards and you'll be Redirected to the Official Film website! :D</p>
+</section>
+
+<!-- LIQUID GLASS / STUDIO -->
+<section class="feature-section" id="about">
+  <div class="feature-glass-panel reveal" style="background-image:url('assets/images/feature-panel-bg.jpg');background-size:cover;background-position:center;">
+    <div class="glass-lines">
+      <div class="glass-line"></div>
+      <div class="glass-line"></div>
+      <div class="glass-line"></div>
+    </div>
+    <div style="position:absolute;inset:0;background:rgba(5,5,5,0.35);border-radius:24px;"></div>
+    <div class="glass-panel-text">
+      <div class="glass-panel-title" style="font-size:16px;font-weight:600;line-height:1.3;">first captured scene from our first Film :')</div>
+    </div>
+  </div>
+  <div class="feature-content reveal">
+    <div class="section-label">The Studio</div>
+    <h2 class="section-title">About/<br>Backstory</h2>
+    <p>PVC Studio is a Roblox Filmmaking Studio Founded by Bacon (Baconisgod5678) and Whitt_RBLX, Creating Movies that are Inspired by Thousands of Studios. Their First Film Doesn't go Well at the First time but Fast forward to Now, They Improved so much. They're the Studios Behind ERROR CODE: 666, Redhill, Big Bang and More.</p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><img id="img-asset-20" src="assets/images/footer-logo.png" alt="Studio Logo" style="height:36px;width:auto;display:block;"></div>
+  <ul class="footer-links">
+    <li><a href="https://discord.gg/kxzeFcHCE9" target="_blank" rel="noopener noreferrer">Discord</a></li>
+    <li><a href="https://youtube.com/@pvcstudio2?si=qtVQXLWtZI1jEVzR" target="_blank" rel="noopener noreferrer">Youtube</a></li>
+    <li><a href="https://www.roblox.com/communities/35738405/PVC-Studio#!/about" target="_blank" rel="noopener noreferrer">Roblox Group</a></li>
+    <li><a href="#">Help</a></li>
+  </ul>
+  <div class="footer-copy">
+    © PVC Studio (PVC) 2023– &nbsp;·&nbsp;
+    All Rights Reserved by topipeHZ <span class="footer-copy-sub">(a Creativity House &amp; Roblox Filmmaking Group for PVC Studio, Tophat Studios, CGFilms and Horizon Studios / formerly Daring Baking Industries)</span>
+  </div>
+</footer>
+
+
+
+<!-- ——— CURSOR GLOW ——— -->
+<div id="cursorGlow" aria-hidden="true" style="position:fixed;pointer-events:none;z-index:9999;width:300px;height:300px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(107,191,62,0.08) 0%,transparent 70%);transition:opacity 0.3s;opacity:0;"></div>
+
+<!-- ——— PHYSICS-BASED LIQUID GLASS (kube.io technique) ——— -->
+
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
