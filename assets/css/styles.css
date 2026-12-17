@@ -2,7 +2,7 @@
   :root {
     --font-display: "SF Pro Display", "Avenir Next", "Avenir", "Century Gothic", sans-serif;
     --font-body: "SF Pro Display", "Avenir Next", "Avenir", "Century Gothic", sans-serif;
-    --font-mono: "SF Pro Display", "Avenir Next", ui-monospace, monospace;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 
   :root {
@@ -250,7 +250,7 @@
 
 body {
     background-color: var(--black);
-    background-image: url('assets/images/hero-background.jpg');
+    background-image: url('../images/hero-background.jpg');
     background-size: cover;
     background-position: center 55%;
     background-repeat: no-repeat;
@@ -948,7 +948,7 @@ body {
   }
 
   .film-card:nth-child(1) .film-bg { background: linear-gradient(135deg, #0a2e1a 0%, #1a4a2e 40%, #0D1F06 100%); }
-  .film-card:nth-child(2) .film-bg { background: #050505 url('assets/images/film-card-bg.jpg') center / cover no-repeat; }
+  .film-card:nth-child(2) .film-bg { background: #050505 url('../images/film-card-bg.jpg') center / cover no-repeat; }
   .film-card:nth-child(3) .film-bg { background: linear-gradient(135deg, #2e1a0a 0%, #4a2e1a 40%, #1a0a07 100%); }
   .film-card:nth-child(4) .film-bg { background: linear-gradient(135deg, #0a1a2e 0%, #1a2e4a 40%, #070a1A 100%); }
   .film-card:nth-child(5) .film-bg { background: linear-gradient(135deg, #1a2e0a 0%, #2e4a1a 40%, #0a1a07 100%); }
@@ -1536,21 +1536,21 @@ body {
 
   @font-face {
     font-family: 'SF Pro Display';
-    src: url('assets/fonts/primary-font.otf') format('opentype');
+    src: url('../fonts/primary-font.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
   }
   @font-face {
     font-family: 'Avenir Next Heavy';
-    src: url('assets/fonts/secondary-font.ttf') format('truetype');
+    src: url('../fonts/secondary-font.ttf') format('truetype');
     font-weight: 900;
     font-style: normal;
     font-display: swap;
   }
   @font-face {
     font-family: 'Alien Block';
-    src: url('assets/fonts/tertiary-font.ttf') format('truetype');
+    src: url('../fonts/tertiary-font.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
